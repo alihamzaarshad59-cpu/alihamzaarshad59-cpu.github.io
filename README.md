@@ -93,7 +93,9 @@ Interested in working together? I offer **web development** and **graphic design
 
 ## 📄 License
 
-This project is open for learning and inspiration. Please do not copy the content, personal information, or project write-ups verbatim. If you fork or reference the design, a small credit is appreciated. 💙
+Copyright (c) 2026 Ali Hamza Arshad. All Rights Reserved.
+
+This repository and its contents (including but not limited to code, design, images, and text) are the personal property of Ali Hamza Arshad. You may view and learn from the code, but you may not copy, modify, distribute, or use this design or content for your own portfolio or commercial purposes without explicit permission.
 
 ---
 
