@@ -1,5 +1,5 @@
 ```markdown
-# 🌐 Ali Hamza Arshad — Personal Portfolio
+# 🌐 Ali Hamza — Personal Portfolio
 
 A single-page, fully responsive personal portfolio website showcasing my journey as a student, web developer, game developer, and cybersecurity enthusiast.
 
@@ -104,6 +104,6 @@ If you like this portfolio or found something useful, consider giving the repo a
 ---
 
 <p align="center">
-  <i>Built with 💻 by Ali Hamza Arshad</i>
+  <i>Built with 💻 by Ali Hamza </i>
 </p>
 ```
